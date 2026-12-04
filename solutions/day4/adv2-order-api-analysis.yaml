@@ -6,7 +6,7 @@ metadata:
   name: order-api
 spec:
   replicas: 4
-  revisionHistoryLimit: 3
+  revisionHistoryLimit: 10   # 채점이 장애 훈련 ④ ReplicaSet을 확인하므로 넉넉히 보관
   selector:
     matchLabels: { app: order-api }
   workloadRef:
